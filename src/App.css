@@ -1,0 +1,34 @@
+
+#root {
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+}
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+.app > * {
+  display: flex;
+  justify-content:space-between; /* sube el contenido */
+  align-items: center;
+  padding: 1rem;
+  gap: 1rem;
+}
+.cs-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+
+}
+.us-container {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  border-bottom: 4px solid gray;
+}
+.cs-element button, .us-element button{
+  margin: 0.5rem;
+}
